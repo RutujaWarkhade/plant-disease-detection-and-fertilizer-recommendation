@@ -1,0 +1,6 @@
+tensorflow>=2.15
+streamlit>=1.30
+numpy
+pillow
+matplotlib
+pandas
